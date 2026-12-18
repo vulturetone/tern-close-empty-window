@@ -16,5 +16,5 @@ that focused window closes.
 ## Install
 
 ```sh
-tern plugin install github.com/finlaybob/tern-close-empty-window
+tern plugin install github.com/vulturetone/tern-close-empty-window
 ```
