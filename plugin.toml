@@ -1,0 +1,6 @@
+schema = 1
+id = "close-empty-window"
+name = "Close empty window"
+version = "0.1.0"
+description = "Closes a Tern window when its last tab closes (Hyprland)."
+window = "window.luau"
